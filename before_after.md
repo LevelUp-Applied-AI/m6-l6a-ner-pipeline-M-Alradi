@@ -1,0 +1,64 @@
+# Before / After NER Comparison
+## Baseline
+Total entities: 1202
+- CARDINAL: 138
+- DATE: 256
+- EVENT: 8
+- FAC: 9
+- GPE: 165
+- LAW: 5
+- LOC: 93
+- MONEY: 63
+- NORP: 21
+- ORDINAL: 9
+- ORG: 184
+- PERCENT: 103
+- PERSON: 36
+- PRODUCT: 6
+- QUANTITY: 92
+- TIME: 8
+- WORK_OF_ART: 6
+
+## Before
+Total entities: 1204
+- CARDINAL: 136
+- DATE: 256
+- EVENT: 2
+- FAC: 8
+- GPE: 165
+- LAW: 5
+- LOC: 93
+- MONEY: 63
+- NORP: 21
+- ORDINAL: 9
+- ORG: 183
+- PERCENT: 103
+- PERSON: 36
+- POLICY: 6
+- PRODUCT: 6
+- QUANTITY: 77
+- REPORT: 2
+- THRESHOLD: 19
+- TIME: 8
+- WORK_OF_ART: 6
+
+## After
+Total entities: 1202
+- CARDINAL: 138
+- DATE: 256
+- EVENT: 8
+- FAC: 9
+- GPE: 165
+- LAW: 5
+- LOC: 93
+- MONEY: 63
+- NORP: 21
+- ORDINAL: 9
+- ORG: 184
+- PERCENT: 103
+- PERSON: 36
+- PRODUCT: 6
+- QUANTITY: 92
+- TIME: 8
+- WORK_OF_ART: 6
+
